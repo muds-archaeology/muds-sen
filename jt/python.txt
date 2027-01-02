@@ -1,0 +1,9 @@
+
+Python が見つかりません。
+
+1. https://www.python.org/downloads/ から、Python 3.11 以降を入れてください。
+   入れるときに「Add python.exe to PATH」に印を付けます。
+2. 入れ終わったら、もう一度 start.cmd をダブルクリックしてください。
+
+職場の PC で入れられないときは、情報システムの担当の方に相談してください。
+
